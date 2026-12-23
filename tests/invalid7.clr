@@ -1,0 +1,12 @@
+<# Semantic errors: redeclared and undeclared names
+start
+    define whole total : 0
+    craft empty noop () [
+        tell "x"
+    ]
+    define whole total : 5
+    define whole count : 1
+    define whole count : 2
+    result : total + 1
+    tell missing
+finish

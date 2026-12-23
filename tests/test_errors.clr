@@ -1,0 +1,47 @@
+<# many semantic errors
+
+start
+    define whole total : 0
+    define dec price : 2.5
+
+    craft whole add (whole a, whole b) [
+        define whole a : 1
+        test (a > b) [
+            yield a
+        ]
+    ]
+
+    craft empty hello () [
+        yield 5
+    ]
+
+    define whole total : 5
+    result : total + 1
+    define whole x : add (2)
+    define whole y : price
+    define whole z : add (1, "no")
+    define whole u
+    tell u
+    test (total) [
+        escape
+    ]
+    define whole k : hello ()
+    total : 10 / 0
+    define logic b : 1 plus pass
+    define message m : "a" + "b"
+    yield 3
+    cycle
+    tell nothing (1)
+    define whole q : q
+    define dec ok : total
+    during (pass) [
+        define whole inner
+        inner : 1
+    ]
+    tell inner
+    test (price eq total) [
+        define whole sh : 1
+    ]
+    define glyph g : 'a'
+    tell g eq "a"
+finish

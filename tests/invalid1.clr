@@ -1,0 +1,5 @@
+<# Lexical error: identifier starts with a digit
+start
+    define whole 2score : 5
+    tell 2score
+finish

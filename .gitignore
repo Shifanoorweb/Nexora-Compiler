@@ -1,0 +1,19 @@
+# Compiled executables
+*.exe
+/lexer
+/syntax
+/semantic
+
+# Generated compiler output
+/output.txt
+/ast.txt
+/syntax_errors.txt
+/semantic_errors.txt
+/semantic_symbols.txt
+/symboltable.txt
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

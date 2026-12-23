@@ -1,0 +1,4 @@
+<# Syntax error: two statements on one line
+start
+    define whole a : 1 tell a
+finish

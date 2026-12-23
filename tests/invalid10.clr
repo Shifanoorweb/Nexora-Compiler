@@ -1,0 +1,9 @@
+<# Semantic errors: escape, cycle, yield misuse and uninitialised use
+start
+    define whole u
+    tell u
+    escape
+    cycle
+    yield 1
+    define whole z : 10 / 0
+finish

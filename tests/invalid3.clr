@@ -1,0 +1,4 @@
+<# Lexical error: string is never closed
+start
+    tell "Hello world
+finish

@@ -1,0 +1,5 @@
+<# Lexical error: underscores are not allowed in names
+start
+    define whole student_name : 5
+    tell student_name
+finish

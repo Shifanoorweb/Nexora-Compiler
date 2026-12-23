@@ -1,0 +1,16 @@
+<# Semantic errors: wrong function calls and returns
+start
+    craft whole add (whole a, whole b) [
+        yield a + b
+    ]
+    craft empty hello () [
+        yield 5
+    ]
+    craft whole noreturn (whole n) [
+        tell n
+    ]
+    define whole x : add (2)
+    define whole y : add (1, "no")
+    define whole z : hello ()
+    tell unknown (1)
+finish

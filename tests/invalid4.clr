@@ -1,0 +1,7 @@
+<# Syntax error: missing closing parenthesis
+start
+    define whole a : 10
+    test (a > 5 [
+        tell a
+    ]
+finish

@@ -1,0 +1,41 @@
+<# sample.clr - CLEAR demonstration program
+
+start
+    define message title : "CLEAR demo"
+    define whole limit : 8
+
+    craft whole factorial (whole n) [
+        test (n <= 1) [
+            yield 1
+        ]
+        yield n * factorial (n - 1)
+    ]
+
+    craft logic isEven (whole n) [
+        yield n % 2 eq 0
+    ]
+
+    craft empty greet (message name) [
+        tell "Hello"
+        tell name
+    ]
+
+    define whole counter : 1
+    define whole upTo
+    greet (title)
+    tell "Enter a number:"
+    listen upTo
+    during (counter <= limit) [
+        test (counter > upTo) [
+            escape
+        ]
+        alt (isEven (counter)) [
+            counter : counter + 1
+            cycle
+        ]
+        or [
+            tell factorial (counter)
+        ]
+        counter : counter + 1
+    ]
+finish

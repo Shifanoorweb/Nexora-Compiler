@@ -1,0 +1,11 @@
+<# Semantic errors: type mismatches and bad conditions
+start
+    define whole age : "twenty"
+    define dec price : 2.5
+    define whole units : price
+    define message text : "a" + "b"
+    define whole n : 3
+    test (n) [
+        tell n
+    ]
+finish

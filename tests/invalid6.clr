@@ -1,0 +1,7 @@
+<# Syntax error: function declared after a main statement
+start
+    tell "begin"
+    craft whole one () [
+        yield 1
+    ]
+finish
